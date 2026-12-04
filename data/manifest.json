@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T00:02:15.361Z",
+  "updatedAt": "2026-12-04T13:25:04.955Z",
   "days": [
     {
       "date": "2026-12-04",
@@ -11,7 +11,7 @@
           "url": "https://www.bbc.com/news",
           "status": "success",
           "screenshot": "archive/2026-12/2026-12-04/bbc.png",
-          "capturedAt": "2026-12-04T00:00:42.519Z"
+          "capturedAt": "2026-12-04T13:23:50.450Z"
         },
         {
           "slug": "cnn",
@@ -19,7 +19,7 @@
           "url": "https://edition.cnn.com/",
           "status": "success",
           "screenshot": "archive/2026-12/2026-12-04/cnn.png",
-          "capturedAt": "2026-12-04T00:01:08.036Z"
+          "capturedAt": "2026-12-04T13:23:58.613Z"
         },
         {
           "slug": "ft",
@@ -27,7 +27,7 @@
           "url": "https://www.ft.com/",
           "status": "success",
           "screenshot": "archive/2026-12/2026-12-04/ft.png",
-          "capturedAt": "2026-12-04T00:01:24.057Z"
+          "capturedAt": "2026-12-04T13:24:13.509Z"
         },
         {
           "slug": "the-times",
@@ -35,7 +35,7 @@
           "url": "https://www.thetimes.com/",
           "status": "success",
           "screenshot": "archive/2026-12/2026-12-04/the-times.png",
-          "capturedAt": "2026-12-04T00:01:47.598Z"
+          "capturedAt": "2026-12-04T13:24:36.988Z"
         }
       ],
       "successCount": 4,
