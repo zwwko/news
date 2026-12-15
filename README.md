@@ -2,16 +2,16 @@
 
 Daily screenshots of major news homepages.
 
-Latest capture: **2026-12-14**
+Latest capture: **2026-12-15**
 
-### 2026-12-14
+### 2026-12-15
 
 Success: 4/4
 
 | | |
 | :----: | :----: |
-| ![BBC](archive/2026-12/2026-12-14/bbc.png) [BBC](archive/2026-12/2026-12-14/bbc.png) | ![CNN](archive/2026-12/2026-12-14/cnn.png) [CNN](archive/2026-12/2026-12-14/cnn.png) |
-| ![Financial Times](archive/2026-12/2026-12-14/ft.png) [Financial Times](archive/2026-12/2026-12-14/ft.png) | ![The Times](archive/2026-12/2026-12-14/the-times.png) [The Times](archive/2026-12/2026-12-14/the-times.png) |
+| ![BBC](archive/2026-12/2026-12-15/bbc.png) [BBC](archive/2026-12/2026-12-15/bbc.png) | ![CNN](archive/2026-12/2026-12-15/cnn.png) [CNN](archive/2026-12/2026-12-15/cnn.png) |
+| ![Financial Times](archive/2026-12/2026-12-15/ft.png) [Financial Times](archive/2026-12/2026-12-15/ft.png) | ![The Times](archive/2026-12/2026-12-15/the-times.png) [The Times](archive/2026-12/2026-12-15/the-times.png) |
 
 ### 历史归档
 
