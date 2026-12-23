@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T05:47:02.925Z",
+  "updatedAt": "2026-12-23T05:00:24.565Z",
   "days": [
+    {
+      "date": "2026-12-23",
+      "sites": [
+        {
+          "slug": "bbc",
+          "name": "BBC",
+          "url": "https://www.bbc.com/news",
+          "status": "success",
+          "screenshot": "archive/2026-12/2026-12-23/bbc.png",
+          "capturedAt": "2026-12-23T04:58:57.814Z"
+        },
+        {
+          "slug": "cnn",
+          "name": "CNN",
+          "url": "https://edition.cnn.com/",
+          "status": "success",
+          "screenshot": "archive/2026-12/2026-12-23/cnn.png",
+          "capturedAt": "2026-12-23T04:59:22.073Z"
+        },
+        {
+          "slug": "ft",
+          "name": "Financial Times",
+          "url": "https://www.ft.com/",
+          "status": "success",
+          "screenshot": "archive/2026-12/2026-12-23/ft.png",
+          "capturedAt": "2026-12-23T04:59:31.481Z"
+        },
+        {
+          "slug": "the-times",
+          "name": "The Times",
+          "url": "https://www.thetimes.com/",
+          "status": "success",
+          "screenshot": "archive/2026-12/2026-12-23/the-times.png",
+          "capturedAt": "2026-12-23T04:59:55.088Z"
+        }
+      ],
+      "successCount": 4,
+      "failedCount": 0
+    },
     {
       "date": "2026-12-22",
       "sites": [
